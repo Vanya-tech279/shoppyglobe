@@ -49,7 +49,7 @@ src/
 ## ⚙️ Installation & Setup
 
 ### 1. Clone the repository
-git clone https://github.com/your-username/shoppyglobe.git
+git clone  https://github.com/your-username/shoppyglobe.git](https://github.com/Vanya-tech279/shoppyglobe
 
 ### 2. Go to project folder
 cd shoppyglobe
@@ -100,7 +100,7 @@ https://dummyjson.com/products
 
 ## 👨‍💻 Author
 
-Name: Your Name  
+Name: Vanya Triloka
 Project: FSD React Assignment  
 Year: 2026  
 
@@ -108,12 +108,6 @@ Year: 2026
 
 ## 📌 GitHub Repository
 
-https://github.com/your-username/shoppyglobe
-
+(https://github.com/Vanya-tech279/shoppyglobe)
 ---
 
-## 🎯 Status
-
-✔ Project Completed  
-✔ Ready for Submission  
-✔ Fully Functional
