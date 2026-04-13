@@ -1,16 +1,119 @@
-# React + Vite
+# 🛒 ShoppyGlobe - E-commerce React Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern React-based e-commerce web application built using Vite, Redux Toolkit, and React Router.  
+This project allows users to browse products, search, add items to cart, and place orders.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- 🏠 Home page with categories
+- 📦 Product listing using API (DummyJSON)
+- 🔍 Search products by name
+- 🛒 Add to cart functionality (Redux Toolkit)
+- ➕➖ Increase / decrease product quantity
+- ❌ Remove items from cart
+- 🧾 Checkout page with form
+- 📄 Product detail page
+- 🚫 404 Not Found page
+- 📱 Fully responsive design
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React (Vite)
+- Redux Toolkit
+- React Router DOM
+- JavaScript (ES6+)
+- CSS3
+- DummyJSON API
+
+---
+
+## 📂 Project Structure
+
+src/
+│── components/
+│── pages/
+│── features/
+│   └── cart/
+│── app/
+│   └── store.js
+│── App.jsx
+│── main.jsx
+│── styles.css
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1. Clone the repository
+git clone https://github.com/your-username/shoppyglobe.git
+
+### 2. Go to project folder
+cd shoppyglobe
+
+### 3. Install dependencies
+npm install
+
+### 4. Run development server
+npm run dev
+
+---
+
+## 🌐 API Used
+
+https://dummyjson.com/products
+
+---
+
+## 🧠 Concepts Used
+
+- React Functional Components
+- Props
+- useState & useEffect
+- Redux state management
+- React Router (Dynamic Routing)
+- API fetching
+- Conditional rendering
+- Array filtering (search feature)
+
+---
+
+## 📱 Responsive Design
+
+- Mobile friendly 📱  
+- Tablet friendly 📟  
+- Desktop friendly 💻  
+
+---
+
+## 🚀 Future Improvements
+
+- Login / Authentication
+- Wishlist feature
+- Payment gateway integration
+- Backend database support
+
+---
+
+## 👨‍💻 Author
+
+Name: Your Name  
+Project: FSD React Assignment  
+Year: 2026  
+
+---
+
+## 📌 GitHub Repository
+
+https://github.com/your-username/shoppyglobe
+
+---
+
+## 🎯 Status
+
+✔ Project Completed  
+✔ Ready for Submission  
+✔ Fully Functional

@@ -1,18 +1,19 @@
 body {
   font-family: Arial;
   margin: 0;
-  background: #f5f5f5;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  min-height: 100vh;
 }
-
 /* HEADER */
 .header {
   display: flex;
   justify-content: space-between;
   padding: 15px;
-  background: #111;
   color: white;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
 }
-
 .header a {
   color: white;
   margin: 0 10px;
@@ -41,7 +42,8 @@ body {
 
 .card:hover {
   transform: translateY(-8px);
-  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+  border: 1px solid rgba(0,0,0,0.1);
 }
 
 .card img {
@@ -56,11 +58,13 @@ body {
   transform: scale(1.05);
 }
 button {
-  background: black;
+  background: linear-gradient(135deg, #111, #333);
   color: white;
-  padding: 8px;
+  padding: 10px 14px;
   border: none;
   cursor: pointer;
+  border-radius: 8px;
+  transition: all 0.3s ease;
 }
 .page {
   padding: 20px;
@@ -127,11 +131,12 @@ input {
   cursor: pointer;
 }
 .badge {
-  background: red;
+  background: #ff3b3b;
   color: white;
-  padding: 3px 7px;
+  padding: 4px 8px;
   border-radius: 50%;
   font-size: 12px;
+  font-weight: bold;
 }
 .home h1 {
   font-size: 40px;
@@ -150,18 +155,19 @@ input {
   border-radius: 8px;
 }
 button:hover {
-  transform: scale(1.05);
-  transition: 0.2s;
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+  transform: scale(1.07);
+  box-shadow: 0 8px 20px rgba(255, 75, 43, 0.3);
 }
 .search {
   width: 320px;
   padding: 12px 15px;
   border-radius: 25px;
-  border: 1px solid #ddd;
+  border: none;
   outline: none;
   font-size: 14px;
-  transition: all 0.3s ease;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  background: white;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
 }
 
 .search:focus {
